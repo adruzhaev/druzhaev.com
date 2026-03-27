@@ -12,6 +12,22 @@
 body {
   background: var(--color-background);
   color: var(--color-foreground);
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 80px 80px;
+}
+
+@keyframes cell-flash {
+  0% {
+    background: rgba(255, 255, 255, 0.02);
+  }
+  80% {
+    background: rgba(255, 255, 255, 0.02);
+  }
+  100% {
+    background: rgba(255, 255, 255, 0);
+  }
 }
 
 /* Page transition: navigate forward (Home -> About) — slide in from right */

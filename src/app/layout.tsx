@@ -3,6 +3,7 @@ import { ViewTransition } from "react";
 import { Geist, Geist_Mono } from "next/font/google";
 import { Header } from "@/components/Header";
 import { MouseSpotlight } from "@/components/MouseSpotlight";
+import { GridClickEffect } from "@/components/GridClickEffect";
 import { resumeData } from "@/data/resume";
 import "./globals.css";
 
@@ -38,6 +39,8 @@ export default function RootLayout({
         className={`${geistSans.variable} ${geistMono.variable} antialiased min-h-screen`}
       >
         <MouseSpotlight />
+        <GridClickEffect />
+
         <div className="max-w-6xl mx-auto px-6 md:px-12">
           <Header name={resumeData.name} titleLine={resumeData.titleLine} />
           <ViewTransition enter={transitionClasses} exit={transitionClasses}>

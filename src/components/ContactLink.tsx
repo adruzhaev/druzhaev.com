@@ -10,6 +10,7 @@ export function ContactLink({
   return (
     <Link
       className="flex items-center justify-between py-4 text-sm text-muted hover:text-foreground transition-colors group"
+      target="_black"
       href={href}
     >
       <span>{display}</span>
